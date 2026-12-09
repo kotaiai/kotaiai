@@ -4,7 +4,7 @@
   <img src="https://www.gitskins.com/api/section/hero?username=kotaiai&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F91441140%3Fu%3D1d8582427135c8d596b90798298019bd5c407364%26v%3D4" alt="kotaiai hero visual" />
 </p>
 
-**Danica Modino** · Frontend or full-stack engineer
+**Danica Modino** · Frontend
 
 ## About
 
